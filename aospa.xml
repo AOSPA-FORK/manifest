@@ -3,7 +3,7 @@
 
   <!-- Build -->
   <remove-project name="platform/build_repo" />
-  <project path="build/make" name="AOSPA-FORK/android_build" remote="aospa" revision="calcite-13400" >
+  <project path="build/make" name="AOSPA-FORK/android_build" remote="aospa" revision="calcite-13600" >
     <linkfile src="CleanSpec.mk" dest="build/CleanSpec.mk" />
     <linkfile src="buildspec.mk.default" dest="build/buildspec.mk.default" />
     <linkfile src="core" dest="build/core" />
@@ -50,15 +50,15 @@
 
   <!-- Frameworks -->
   <remove-project name="platform/frameworks/av" />
-  <project path="frameworks/av" name="AOSPA-FORK/android_frameworks_av" remote="aospa" revision="calcite-13400" />
+  <project path="frameworks/av" name="AOSPA-FORK/android_frameworks_av" remote="aospa" revision="calcite-13600" />
   <remove-project name="platform/frameworks/base" />
-  <project path="frameworks/base" name="AOSPA-FORK/android_frameworks_base" remote="aospa" revision="calcite-13400" />
+  <project path="frameworks/base" name="AOSPA-FORK/android_frameworks_base" remote="aospa" revision="calcite-13600" />
   <remove-project name="platform/frameworks/native" />
-  <project path="frameworks/native" name="AOSPA-FORK/android_frameworks_native" remote="aospa" revision="calcite-13400" />
+  <project path="frameworks/native" name="AOSPA-FORK/android_frameworks_native" remote="aospa" revision="calcite-13600" />
 
   <!-- Hardware -->
   <remove-project name="platform/hardware/interfaces" />
-  <project path="hardware/interfaces" name="AOSPA-FORK/android_hardware_interfaces" remote="aospa" revision="calcite-13400" />
+  <project path="hardware/interfaces" name="AOSPA-FORK/android_hardware_interfaces" remote="aospa" revision="calcite-13600" />
   <remove-project name="platform/hardware/libhardware" />
   <project path="hardware/libhardware" name="AOSPA/android_hardware_libhardware" remote="aospa" />
   <remove-project name="platform/hardware/qcom/wlan" />
@@ -87,28 +87,28 @@
   <remove-project name="platform/packages/apps/Launcher3" />
   <project path="packages/apps/Launcher3" name="AOSPA/android_packages_apps_Launcher3" remote="aospa" />
   <remove-project name="platform/packages/apps/Settings" />
-  <project path="packages/apps/Settings" name="AOSPA-FORK/android_packages_apps_Settings" remote="aospa" revision="calcite-13400" />
+  <project path="packages/apps/Settings" name="AOSPA-FORK/android_packages_apps_Settings" remote="aospa" revision="calcite-13600" />
   <remove-project name="platform/packages/apps/ThemePicker" />
   <project path="packages/apps/ThemePicker" name="AOSPA/android_packages_apps_ThemePicker" remote="aospa" />
   <remove-project name="platform/packages/apps/WallpaperPicker2" />
   <project path="packages/apps/WallpaperPicker2" name="AOSPA/android_packages_apps_WallpaperPicker2" remote="aospa" />
   <remove-project name="platform/packages/modules/Bluetooth" />
-  <project path="packages/modules/Bluetooth" name="AOSPA-FORK/android_packages_modules_Bluetooth" remote="aospa" revision="calcite-13400" />
+  <project path="packages/modules/Bluetooth" name="AOSPA-FORK/android_packages_modules_Bluetooth" remote="aospa" revision="calcite-13600" />
   <remove-project name="platform/packages/modules/Connectivity" />
   <project path="packages/modules/Connectivity" name="AOSPA-FORK/android_packages_modules_Connectivity" remote="aospa" revision="calcite-13400" />
   <remove-project name="platform/packages/services/Telecomm" />
-  <project path="packages/services/Telecomm" name="AOSPA-FORK/android_packages_services_Telecomm" remote="aospa" revision="calcite-13400" />
+  <project path="packages/services/Telecomm" name="AOSPA-FORK/android_packages_services_Telecomm" remote="aospa" revision="calcite-13600" />
 
   <!-- Prebuilts (AOSPA) -->
   <project path="prebuilts/extract-tools" name="AOSPA/android_prebuilts_extract-tools" remote="aospa" />
 
   <!-- System -->
   <remove-project name="platform/system/media" />
-  <project path="system/media" name="AOSPA-FORK/android_system_media" remote="aospa" revision="calcite-13400" />
+  <project path="system/media" name="AOSPA-FORK/android_system_media" remote="aospa" revision="calcite-13600" />
   <remove-project name="platform/system/bpf" />
   <project path="system/bpf" name="AOSPA/android_system_bpf" remote="aospa" />
   <remove-project name="platform/system/core" />
-  <project path="system/core" name="AOSPA-FORK/android_system_core" remote="aospa" revision="calcite-13400" />
+  <project path="system/core" name="AOSPA-FORK/android_system_core" remote="aospa" revision="calcite-13600" />
   <remove-project name="platform/system/fs/fs_mgr" />
   <project path="system/fs/fs_mgr" name="AOSPA-FORK/android_system_fs_fs_mgr" remote="aospa" revision="calcite-13400" />
   <remove-project name="platform/system/update_engine" />
@@ -136,7 +136,7 @@
   <remove-project name="platform/vendor/qcom-opensource/bluetooth" />
   <project path="vendor/qcom/opensource/commonsys/bluetooth" name="AOSPA-FORK/android_vendor_qcom-opensource_bluetooth-commonsys" remote="aospa" revision="calcite-13400" />
   <remove-project name="platform/vendor/qcom-opensource/display-commonsys-intf" />
-  <project path="vendor/qcom/opensource/commonsys-intf/display" name="AOSPA-FORK/android_vendor_qcom_opensource_commonsys-intf_display" remote="aospa" revision="calcite-13400" />
+  <project path="vendor/qcom/opensource/commonsys-intf/display" name="AOSPA-FORK/android_vendor_qcom_opensource_commonsys-intf_display" remote="aospa" revision="calcite-13600" />
 
   <!-- Vendor (QCOM Vendor) -->
   <remove-project name="platform/vendor/nxp/opensource/keymaster" />
